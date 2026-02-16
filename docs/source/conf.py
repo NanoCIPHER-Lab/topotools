@@ -19,14 +19,14 @@ extensions = []
 templates_path = ['_templates']
 exclude_patterns = []
 
-
-
 # -- Options for HTML output -------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 html_theme = 'furo'
+master_doc = 'index'
 html_static_path = ["_static"]
 html_logo = "_static/TopoTools-logo.png"
+html_css_files = ['custom.css']
 html_theme_options = {
     "sidebar_hide_name": True,
 }
